@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+original_reproduction_outputs.zip
+results/original_reproduction/logs/
+results/original_reproduction/weights/
